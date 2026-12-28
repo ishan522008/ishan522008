@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello 👋🏻 I'm Ishan 😁
 
 <!--
 **ishan522008/ishan522008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
